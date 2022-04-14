@@ -1,0 +1,10 @@
+## Data definition
+[Subject Definitions](https://www.socialexplorer.com/data/ACS2010_5yr/documentation/1befbc0e-ab9c-4825-8545-aa661cba8423#f2e66ddb-6ba5-4841-9ce5-b8cc24802b15)  
+[Access code lists and other info](https://www.census.gov/programs-surveys/acs/technical-documentation/code-lists.2019.html)  
+[Code list 2019](https://www2.census.gov/programs-surveys/acs/tech_docs/code_lists/2019_ACS_Code_Lists.pdf)  
+[Online table browser](https://data.census.gov/cedsci/table?t=Household%20and%20Family&tid=DECENNIALDPCD1132010.113DP1)
+
+## Code documentation
+[api overview](https://www.census.gov/content/dam/Census/library/publications/2020/acs/acs_api_handbook_2020_ch02.pdf)
+[tidycensus overview](https://walker-data.com/census-r/an-introduction-to-tidycensus.html)
+[View ACS variables example](https://rpubs.com/kitadasmalley/getACSVars)
