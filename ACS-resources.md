@@ -5,6 +5,7 @@
 [Online table browser](https://data.census.gov/cedsci/table?t=Household%20and%20Family&tid=DECENNIALDPCD1132010.113DP1)
 
 ## Code documentation
-[api overview](https://www.census.gov/content/dam/Census/library/publications/2020/acs/acs_api_handbook_2020_ch02.pdf)  
+[api/variable names overview 2020](https://www.census.gov/content/dam/Census/library/publications/2020/acs/acs_api_handbook_2020_ch02.pdf)  
+[api/variable names overview 2019](https://www.census.gov/content/dam/Census/library/publications/2019/acs/acs_summary-file_handbook_2019_ch03.pdf)
 [tidycensus overview](https://walker-data.com/census-r/an-introduction-to-tidycensus.html)  
 [View ACS variables example](https://rpubs.com/kitadasmalley/getACSVars)
