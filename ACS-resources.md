@@ -10,3 +10,7 @@
 [ACS data handbook full](https://www.census.gov/content/dam/Census/library/publications/2019/acs/acs_summary-file_handbook_2019.pdf)  
 [tidycensus overview](https://walker-data.com/census-r/an-introduction-to-tidycensus.html)  
 [View ACS variables example](https://rpubs.com/kitadasmalley/getACSVars)
+
+## Land Area Information
+[Geocorr app](https://mcdc.missouri.edu/applications/geocorr.html)  
+[our results](https://mcdc.missouri.edu/cgi-bin/broker?_PROGRAM=apps.geocorr2018.sas&_SERVICE=MCDC_long&_debug=0&state=Wa53&g1_=_us_&g2_=bg&wtvar=LandSQMI&nozerob=1&title=&csvout=1&namoptf=b&listout=1&lstfmt=html&namoptr=b&oropt=&counties=&metros=&places=&latitude=&longitude=&locname=&distance=&kiloms=0&nrings=&r1=&r2=&r3=&r4=&r5=&r6=&r7=&r8=&r9=&r10=&lathi=&latlo=&longhi=&longlo=)
